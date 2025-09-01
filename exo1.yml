@@ -1,0 +1,19 @@
+openapi: 3.0.0
+info:
+  title: API Ping EXO1
+  version: 1.0.0
+  description: Une API très simple qui répond "pong" à un ping.
+
+paths:
+  /ping:
+    get:
+      summary: Vérifie si l'API est en ligne
+      responses:
+        '200':
+          description: Réponse réussie
+          content:
+            text/plain:
+              schema:
+                type: string
+                example: pong
+
